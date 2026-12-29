@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RS Haji and Umra Service and Travels | Umrah & Hajj Packages from India</title>
+  <meta name="description" content="Trusted Umrah and Hajj booking portal for Indian pilgrims. Compare economy, standard, premium, Ramadan, family and senior packages, track Nusuk Masar visa status, and access Tamil, English, Urdu and Hindi pilgrim guides." />
+  <meta property="og:title" content="RS Haji and Umra Service and Travels" />
+  <meta property="og:description" content="Umrah-first packages from Chennai, Mumbai, Delhi, Hyderabad, Bengaluru, Kochi & Kolkata with transparent INR pricing, instalment plans, and multilingual guidance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Regulatory Clarity Strip -->
+  <div class="notice-bar">
+    <div class="container">
+      <span><strong>Regulatory Notice:</strong> Umrah visas lodged via licensed Nusuk Masar partners · Hajj seats offered strictly via approved Combined HGO (MoMA) partners.</span>
+      <div class="notice-links">
+        <a href="#compliance" id="jump-compliance">Partner &amp; Refund Details</a>
+        <a href="#enquiry" id="jump-enquiry">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brand-link" data-nav="home">
+        <span id="brand-logo-slot"></span>
+        <span class="brand-text">
+          <span class="brand-name">RS Haji &amp; Umra</span>
+          <span class="brand-sub">Service &amp; Travels · India</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-btn active" data-nav="home" id="nav-home">Home &amp; Packages</button>
+        <button type="button" class="nav-btn" data-nav="guide" id="nav-guide">Pilgrim Guide</button>
+        <button type="button" class="nav-btn" data-nav="dashboard" id="nav-dashboard">My Dashboard</button>
+        <button type="button" class="nav-btn" data-nav="admin" id="nav-admin">Admin Panel</button>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/919840000000?text=Assalamu%20Alaikum%2C%20I%20would%20like%20details%20about%20Umrah%20packages%20from%20RS%20Haji%20and%20Umra%20Service%20and%20Travels." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" id="header-wa-btn">WhatsApp Help</a>
+        <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== VIEW 1: HOME & PACKAGES ==================== -->
+    <section id="view-home" class="app-view active">
+      <div class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <div class="hero-eyebrow">RS Haji and Umra Service and Travels</div>
+              <h1>Sacred Journeys from India, Guided with Care &amp; Transparency.</h1>
+              <p class="hero-lead">Compare verified Umrah packages across Economy, Standard, Premium, Ramadan, Family and Senior tiers — plus Hajj pre-registration with approved CHGO partners. Clear rupee pricing, flexible UPI instalments, and guidance in Tamil, English, Urdu &amp; Hindi.</p>
+              <div class="hero-cta-row">
+                <a href="#packages" class="btn btn-primary" id="hero-explore-btn">Explore Packages</a>
+                <button type="button" class="btn btn-outline" id="hero-custom-btn">Build Custom Package</button>
+                <button type="button" class="btn btn-ghost" data-nav="guide" id="hero-guide-btn">4-Language Pilgrim Guide →</button>
+              </div>
+              <div class="hero-metrics">
+                <div>
+                  <div class="metric-val">7 Cities</div>
+                  <div class="metric-label">Departures across India</div>
+                </div>
+                <div>
+                  <div class="metric-val">₹89,500</div>
+                  <div class="metric-label">Starting Umrah (all-in)</div>
+                </div>
+                <div>
+                  <div class="metric-val">4 Languages</div>
+                  <div class="metric-label">Tamil · EN · Urdu · Hindi</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <div id="hero-art-slot"></div>
+              <div class="hero-caption">
+                <div>
+                  <strong>Umrah-First Verified Marketplace</strong>
+                  <span>Transparent operator licensing, Haram distance &amp; refund policy upfront.</span>
+                </div>
+                <span class="badge badge-gold">India · 2027</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Search & Filter Bar -->
+          <div class="search-shell" id="packages">
+            <form id="search-form" class="search-grid">
+              <div class="field">
+                <label for="filter-city">Departure City</label>
+                <select id="filter-city"></select>
+              </div>
+              <div class="field">
+                <label for="filter-budget">Max Budget (₹)</label>
+                <select id="filter-budget">
+                  <option value="">Any Budget</option>
+                  <option value="100000">Up to ₹1,00,000</option>
+                  <option value="135000">Up to ₹1,35,000</option>
+                  <option value="175000">Up to ₹1,75,000</option>
+                  <option value="200000">Up to ₹2,00,000</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-days">Duration</label>
+                <select id="filter-days">
+                  <option value="">Any Length</option>
+                  <option value="short">Up to 10 Days</option>
+                  <option value="mid">11 – 14 Days</option>
+                  <option value="long">15+ Days</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-distance">Haram Distance</label>
+                <select id="filter-distance">
+                  <option value="">Any Distance</option>
+                  <option value="250">Within 250 m</option>
+                  <option value="450">Within 450 m</option>
+                  <option value="900">Up to 900 m</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-date">Preferred Month</label>
+                <select id="filter-date">
+                  <option value="">All Months</option>
+                  <option value="2027-01">January 2027</option>
+                  <option value="2027-02">February 2027</option>
+                  <option value="2027-03">March 2027</option>
+                  <option value="2027-04">April 2027</option>
+                  <option value="2027-05">May 2027</option>
+                </select>
+              </div>
+              <div class="field">
+                <button type="submit" class="btn btn-primary" id="apply-search-btn">Search</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Packages Catalog -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Curated Departures</div>
+              <h2>Umrah &amp; Hajj Packages</h2>
+              <p class="section-desc">Compare verified distances from Masjid al-Haram, meal options, group leader language, and transparent operator references.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="reset-filters-btn">Reset Filters</button>
+          </div>
+
+          <div class="pill-row" id="tier-pills"></div>
+
+          <div class="sort-bar">
+            <span id="results-count">Showing 7 packages</span>
+            <label>Sort by:
+              <select id="sort-select" style="margin-left:6px;padding:6px 10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface);">
+                <option value="recommended">Recommended</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="distance">Nearest to Haram</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="pkg-grid" id="packages-grid"></div>
+        </div>
+      </section>
+
+      <!-- Ways to Book & Build Separately Banner -->
+      <section class="section">
+        <div class="container">
+          <div class="card card-emerald">
+            <div class="split-2" style="align-items:center;">
+              <div>
+                <div class="section-kicker" style="color:#e8cfa0;">Flexible Booking</div>
+                <h3 style="font-size:30px;">All-in-One Package or Pick Services Separately</h3>
+                <p>Need only an Umrah visa via Nusuk Masar? Or prefer booking flights, Makkah/Madinah hotels, Haramain Rail, Indian meals, and guided Ziyarat à la carte? Add optional insurance, Saudi 5G eSIM, Ihram kits, airport pickup, or senior wheelchair escort.</p>
+              </div>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;">
+                <button type="button" class="btn btn-accent" id="open-customizer-banner-btn">Customize Services</button>
+                <button type="button" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.4);" data-nav="dashboard">Track Visa &amp; Payments</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust, Licensing & Refund Policy -->
+      <section class="section" id="compliance">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Trust &amp; Compliance</div>
+              <h2>Verified Operators, Clear Rules &amp; Honest Pricing</h2>
+              <p class="section-desc">Designed around India’s Ministry of Minority Affairs (HGO / CHGO) and Saudi Arabia’s Nusuk Masar requirements. Replace placeholder license IDs with your signed partner credentials before launching.</p>
+            </div>
+          </div>
+
+          <div class="split-3" style="margin-bottom:22px;">
+            <div class="card">
+              <h4>Hajj Regulatory Check</h4>
+              <p>A standard travel business registration alone cannot sell Hajj seats in India. Hajj quotas require approval through the Ministry of Minority Affairs’ yearly HGO process (for 2027, individual operators joined Combined HGOs).</p>
+              <span class="badge badge-warning">CHGO Partner Required</span>
+            </div>
+            <div class="card">
+              <h4>Umrah Visa via Nusuk Masar</h4>
+              <p>Umrah visas are lodged through licensed operators connected to Saudi Arabia’s Nusuk Masar platform. Start Umrah-first with vetted partners and add Hajj allotment seats once your partner consortium is signed.</p>
+              <span class="badge badge-success">Umrah-First Path</span>
+            </div>
+            <div class="card">
+              <h4>Transparent Refund Policy</h4>
+              <ul class="compliance-list">
+                <li><strong>30+ days prior:</strong> Free date shift or deposit credit</li>
+                <li><strong>15–29 days prior:</strong> ₹15,000 admin/supplier fee</li>
+                <li><strong>Under 15 days:</strong> Airline &amp; hotel actuals apply</li>
+                <li><strong>Visa fees:</strong> Non-refundable once lodged on Nusuk Masar</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom:22px;">
+            <div class="section-head" style="margin-bottom:14px;">
+              <div>
+                <h3 style="margin-bottom:4px;">Partner Operator Directory (Demo Format)</h3>
+                <p style="margin:0;font-size:13px;color:var(--ink-muted);">Before collecting live deposits, replace sample slots below with verified partner approval numbers and signed MoUs.</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Operator Name</th><th>Scope &amp; Platform</th><th>License / Reg Reference</th><th>Hub</th><th>Status</th></tr>
+                </thead>
+                <tbody id="operators-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Pilgrim Reviews -->
+          <div class="split-3" id="reviews-grid"></div>
+        </div>
+      </section>
+
+      <!-- Support, Ways to Earn Snapshot & Enquiry Form -->
+      <section class="section" id="enquiry">
+        <div class="container">
+          <div class="split-2">
+            <div class="card">
+              <div class="section-kicker">Quick Callback &amp; Enquiry</div>
+              <h3>Plan Your Journey with Our Desk</h3>
+              <p>Submit your preferred departure city and travel month. Your enquiry is logged instantly into the Admin Panel for follow-up.</p>
+              <form id="enquiry-form" style="display:grid;gap:12px;margin-top:16px;">
+                <div class="split-2" style="gap:12px;">
+                  <div class="field">
+                    <label for="enq-name">Full Name</label>
+                    <input type="text" id="enq-name" required placeholder="e.g. Abdul Rahman" />
+                  </div>
+                  <div class="field">
+                    <label for="enq-phone">WhatsApp / Phone</label>
+                    <input type="tel" id="enq-phone" required placeholder="+91 98XXX XXXXX" />
+                  </div>
+                </div>
+                <div class="split-2" style="gap:12px;">
+                  <div class="field">
+                    <label for="enq-city">Departure City</label>
+                    <select id="enq-city"></select>
+                  </div>
+                  <div class="field">
+                    <label for="enq-lang">Preferred Language</label>
+                    <select id="enq-lang">
+                      <option>Tamil</option>
+                      <option>English</option>
+                      <option>Urdu</option>
+                      <option>Hindi</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="split-2" style="gap:12px;">
+                  <div class="field">
+                    <label for="enq-pkg">Package Interest</label>
+                    <select id="enq-pkg"></select>
+                  </div>
+                  <div class="field">
+                    <label for="enq-travellers">Travellers</label>
+                    <input type="number" id="enq-travellers" min="1" max="40" value="2" />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="enq-month">Preferred Travel Month</label>
+                  <input type="text" id="enq-month" placeholder="e.g. February 2027 / Ramadan" />
+                </div>
+                <div class="field">
+                  <label for="enq-msg">Notes (wheelchair, kids, room sharing)</label>
+                  <textarea id="enq-msg" rows="3" placeholder="Tell us any special comfort or food requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="enq-submit-btn">Send Enquiry</button>
+              </form>
+            </div>
+
+            <div style="display:grid;gap:20px;align-content:start;">
+              <div class="card card-tint">
+                <div class="section-kicker">Pilgrim Support Desk</div>
+                <h3>Direct Human Help, Day &amp; Night</h3>
+                <p>Questions about passports, elders, or group departures? Speak directly with a coordinator in your language.</p>
+                <div style="display:grid;gap:10px;margin:16px 0;font-size:14px;">
+                  <div><strong>WhatsApp Desk:</strong> +91 98400 00000 (Sample)</div>
+                  <div><strong>Helpline:</strong> Mon–Sat · 9:30 AM – 7:30 PM IST</div>
+                  <div><strong>Email:</strong> salaam@rshajiumratravels.example</div>
+                  <div><strong>Group Leader Hotline:</strong> Shared upon deposit confirmation</div>
+                </div>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                  <a href="https://wa.me/919840000000?text=Assalamu%20Alaikum%2C%20I%20need%20help%20choosing%20an%20Umrah%20package." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Chat on WhatsApp</a>
+                  <button type="button" class="btn btn-outline" data-nav="guide">Open Pilgrim Guide</button>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="section-kicker">Business Roadmap</div>
+                <h4>Launch in 3 Practical Phases</h4>
+                <ul class="compliance-list">
+                  <li><strong>V1 (Live Now):</strong> Package list, filters, enquiry form, WhatsApp help, 4-language guide &amp; admin console.</li>
+                  <li><strong>V2 (Included Demo):</strong> Online booking, UPI/card instalments, receipts, passport upload &amp; visa tracking.</li>
+                  <li><strong>V3 (Next):</strong> Live flight/hotel APIs, Razorpay/Cashfree gateway, B2B agent logins &amp; mobile app.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 2: MULTILINGUAL PILGRIM GUIDE ==================== -->
+    <section id="view-guide" class="app-view">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Multilingual Companion</div>
+              <h2>Umrah &amp; Hajj Pilgrim Guide</h2>
+              <p class="section-desc">Clear step-by-step instructions, authentic duas with Arabic script, interactive packing checklist, and health guidelines in 4 languages.</p>
+            </div>
+            <div class="lang-switch" role="group" aria-label="Guide language">
+              <button type="button" class="lang-btn active" data-lang="en">English</button>
+              <button type="button" class="lang-btn" data-lang="ta">தமிழ்</button>
+              <button type="button" class="lang-btn" data-lang="ur">اردو</button>
+              <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+            </div>
+          </div>
+
+          <div class="tabs" id="guide-tabs"></div>
+          <div id="guide-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: CUSTOMER DASHBOARD ==================== -->
+    <section id="view-dashboard" class="app-view">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Pilgrim Portal (Demo)</div>
+              <h2>My Bookings, Documents &amp; Visa Tracker</h2>
+              <p class="section-desc">View payment balances, print receipts, upload passport &amp; photo files, check Nusuk Masar visa progress, and contact your group leader.</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" id="dash-new-booking-btn">+ New Booking</button>
+          </div>
+          <div id="dashboard-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: ADMIN PANEL ==================== -->
+    <section id="view-admin" class="app-view">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Operations Console (Local Demo)</div>
+              <h2>Admin Panel</h2>
+              <p class="section-desc">Manage packages, seat inventory, prices, customer bookings, instalments, refunds, Nusuk Masar visa stages, and enquiries. Changes persist in your browser.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-sm" id="export-csv-btn">Export Bookings CSV</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="reset-demo-btn">Reset Demo Data</button>
+            </div>
+          </div>
+
+          <div class="kpi-grid" id="admin-kpis"></div>
+
+          <div class="tabs" id="admin-tabs">
+            <button type="button" class="tab-btn active" data-atab="bookings">Bookings &amp; Payments</button>
+            <button type="button" class="tab-btn" data-atab="packages">Packages &amp; Seats</button>
+            <button type="button" class="tab-btn" data-atab="enquiries">Enquiries Inbox</button>
+          </div>
+
+          <div id="admin-content"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Compare Bar -->
+  <div class="compare-bar" id="compare-bar" role="status" aria-live="polite">
+    <span id="compare-count-text">0 selected</span>
+    <button type="button" class="btn btn-accent btn-sm" id="open-compare-btn">Compare Side-by-Side</button>
+    <button type="button" class="btn btn-ghost btn-sm" style="color:#e8cfa0;" id="clear-compare-btn">Clear</button>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919840000000?text=Assalamu%20Alaikum%2C%20please%20share%20latest%20Umrah%20package%20dates%20from%20India." target="_blank" rel="noopener noreferrer" class="wa-float" id="float-wa-btn">
+    <span>WhatsApp Help</span>
+  </a>
+
+  <!-- Modal Backdrop (Booking, Customizer, Compare, Receipt) -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modal-title">Modal</h3>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot" id="modal-foot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>RS Haji and Umra Service and Travels</h4>
+          <p style="color:#bac4be;margin:0 0 12px;">Helping pilgrims across India plan dignified, transparent Umrah and Hajj journeys with verified partner operators and 4-language guidance.</p>
+          <span class="badge badge-gold">India · Partner-Verified Model</span>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#packages" data-nav="home">Umrah &amp; Hajj Packages</a></li>
+            <li><a href="#guide" data-nav="guide">4-Language Pilgrim Guide</a></li>
+            <li><a href="#dashboard" data-nav="dashboard">Visa Tracker &amp; Receipts</a></li>
+            <li><a href="#admin" data-nav="admin">Admin Operations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Ways We Serve</h4>
+          <ul>
+            <li>Economy, Standard &amp; Premium Umrah</li>
+            <li>Ramadan, Family &amp; Senior Care</li>
+            <li>Visa, Hotels, Meals &amp; Ziyarat</li>
+            <li>CHGO Partner Hajj Waitlist</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact (Sample Placeholders)</h4>
+          <ul>
+            <li>Chennai, Tamil Nadu, India</li>
+            <li>Phone / WhatsApp: +91 98400 00000</li>
+            <li>salaam@rshajiumratravels.example</li>
+            <li>Mon–Sat · 9:30 AM – 7:30 PM IST</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026–2027 RS Haji and Umra Service and Travels. All rights reserved.</span>
+        <span>Demo preview — replace sample phone numbers, GST, HGO/CHGO IDs &amp; connect a live payment gateway (Razorpay/Cashfree) before accepting real payments.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="art.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
